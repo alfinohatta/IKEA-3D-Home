@@ -1,0 +1,21 @@
+import { Mountain } from 'lucide-react';
+import Link from 'next/link';
+
+export default function Footer() {
+  const currentYear = new Date().getFullYear();
+
+  return (
+    <footer className="w-full py-6 md:py-8 border-t bg-background">
+      <div className="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="flex items-center gap-2">
+          <Mountain className="h-6 w-6 text-primary" />
+          <p className="text-sm text-muted-foreground">© {currentYear} IKEA 3D Home. All rights reserved.</p>
+        </div>
+        <nav className="flex gap-4 sm:gap-6 text-sm">
+          <Link href="#" className="text-muted-foreground hover:text-primary transition-colors">Privacy Policy</Link>
+          <Link href="#" className="text-muted-foreground hover:text-primary transition-colors">Terms of Service</Link>
+        </nav>
+      </div>
+    </footer>
+  );
+}
